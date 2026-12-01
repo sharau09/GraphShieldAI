@@ -13,12 +13,18 @@ class SampleGenerator:
 
         print("\nCreating development dataset...")
 
+        if df.empty:
+            raise ValueError("Cannot sample from an empty PaySim dataset.")
+
+        actual_size = min(sample_size, len(df))
         sample = df.sample(
-            n=sample_size,
+            n=actual_size,
             random_state=42
         )
 
-        output_path = Path("data/processed/paysim_sample_100k.csv")
+        project_root = Path(__file__).resolve().parents[2]
+        output_path = project_root / "data" / "processed" / "paysim_sample_100k.csv"
+        output_path.parent.mkdir(parents=True, exist_ok=True)
 
         sample.to_csv(output_path, index=False)
 
