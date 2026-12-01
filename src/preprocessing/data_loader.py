@@ -10,8 +10,10 @@ import pandas as pd
 class DataLoader:
 
     def __init__(self):
-        self.dataset_path = Path(
-            "data/raw/PS_20174392719_1491204439457_log.csv"
+        project_root = Path(__file__).resolve().parents[2]
+        self.dataset_path = (
+            project_root / "data" / "raw" /
+            "PS_20174392719_1491204439457_log.csv"
         )
 
     def load_dataset(self):
