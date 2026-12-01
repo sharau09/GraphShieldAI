@@ -319,6 +319,14 @@ https://www.kaggle.com/datasets/ealaxi/paysim1
 
 ---
 
+## Evaluation caveats
+
+This repository is a research prototype, not a validated fraud-screening service. The current pipeline builds graph topology and customer aggregates from the sampled transaction set before the tabular train/test split. Those graph-derived features can expose information from transactions that would not yet be available at prediction time. The GNN experiment is transductive and uses a random node split over a graph built from the full sample. Therefore, reported scores should be treated as exploratory—not as unbiased production performance.
+
+The node-level GNN feature matrix intentionally excludes `fraud_ratio`, which is derived directly from fraud labels. A rigorous next iteration should use chronological or entity-disjoint splits, construct graph features using training-period data only, fit preprocessing on training folds, and evaluate on a later untouched period. The PaySim dataset is not included; place the downloaded source CSV at the path described above.
+
+---
+
 # 🚀 Future Improvements
 
 - Graph Attention Networks (GAT)
