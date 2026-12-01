@@ -2,7 +2,7 @@
 
 > AI-Powered Fraud Detection using Machine Learning, Graph Neural Networks, FastAPI and Streamlit.
 
-![Python](https://img.shields.io/badge/Python-3.13-blue)
+![Python](https://img.shields.io/badge/Python-3.11-blue)
 ![XGBoost](https://img.shields.io/badge/XGBoost-ML-success)
 ![PyTorch](https://img.shields.io/badge/PyTorch-GNN-red)
 ![FastAPI](https://img.shields.io/badge/FastAPI-API-green)
