@@ -54,7 +54,6 @@ class GNNFeatureDataset:
             "cash_out_count",
             "transfer_count",
             "payment_count",
-            "fraud_ratio",
             "risk_score",
 
             # Graph Features
