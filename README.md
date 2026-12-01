@@ -253,7 +253,7 @@ streamlit run dashboard/app.py
 Clone repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/GraphShieldAI.git
+git clone https://github.com/sharau09/GraphShieldAI.git
 ```
 
 Go to project
