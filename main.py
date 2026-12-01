@@ -1,3 +1,10 @@
+from pathlib import Path
+import os
+
+# Pipeline outputs and data paths are resolved from the repository root.
+PROJECT_ROOT = Path(__file__).resolve().parent
+os.chdir(PROJECT_ROOT)
+
 from src.preprocessing.data_loader import DataLoader
 from src.preprocessing.data_validator import DataValidator
 from src.preprocessing.data_profiler import DataProfiler
